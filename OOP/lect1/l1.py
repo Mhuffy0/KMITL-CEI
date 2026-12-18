@@ -85,11 +85,13 @@ class Guild:
             
             
 banana_sword = Weapon("Banana Sword", 10)
-paper_armor = Armor("Paper Armor", 5)
 Stick_bow = Weapon("Stick Bow", 8)
+magic_wand = Weapon("Magic Wand", 12)
+
+paper_armor = Armor("Paper Armor", 5)
 tshirt_armor = Armor("T shirt", 10)
 robe_armor = Armor("Robe", 3)
-magic_wand = Weapon("Magic Wand", 12)
+
     
 player1 = Player("Hero_01", 1, 100, banana_sword, paper_armor)
 player2 = Player("Archer_02", 2, 120, Stick_bow, tshirt_armor)
